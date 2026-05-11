@@ -1,0 +1,8 @@
+.hombre {
+    background-color:lightblue;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
